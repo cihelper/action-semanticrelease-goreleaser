@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.1](https://github.com/cihelper/action-semanticrelease-goreleaser/compare/v1.1.0...v1.1.1) (2026-12-26)
+
+### Bug Fixes
+
+* **deps:** update actions ([c652c59](https://github.com/cihelper/action-semanticrelease-goreleaser/commit/c652c597433f019d59a1edf7fe75550d35adfe7f))
+* respect false for setup inputs ([10ad157](https://github.com/cihelper/action-semanticrelease-goreleaser/commit/10ad157b172d5591b51c26954fc26fc296cea11d))
+
 ## [1.1.0](https://github.com/cihelper/action-semanticrelease-goreleaser/compare/v1.0.4...v1.1.0) (2024-11-07)
 
 
