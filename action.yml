@@ -72,12 +72,12 @@ runs:
   using: "composite"
   steps:
     - name: Setup Go
-      if: ${{ inputs.setup-go }}
+      if: ${{ inputs.setup-go == 'true' }}
       uses: actions/setup-go@4a3601121dd01d1626a1e23e37211e3254c1c06c # v6
       with:
         go-version-file: "${{ inputs.go-version-file }}"
     - name: Setup Goreleaser
-      if: ${{ inputs.setup-goreleaser }}
+      if: ${{ inputs.setup-goreleaser == 'true' }}
       uses: goreleaser/goreleaser-action@5daf1e915a5f0af01ddbcd89a43b8061ff4f1a89 # v7
       with:
         install-only: "true"
